@@ -39,7 +39,7 @@ thiserror = "2.0.18"
 serde = { version = "1.0.228", features = ["derive"] }
 toml = "1.1.2"
 sscanf = "0.5.0"
-colorsys = "0.8.0"
+colorsys = "1.1.1"
 dirs = "7.0.0"
 rust-embed = { version = "8.11.0", features = ["compression"] }
 tera = "2.0.0"

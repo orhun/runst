@@ -132,9 +132,9 @@ checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 
 [[package]]
 name = "colorsys"
-version = "1.1.1"
+version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00b70d98fc6fcfddd4ce2f630dbaab0456361fdf09dc0a3fabfbfd03f39fc5a7"
+checksum = "56f0ece3ac823eff59da17d56dd38d7174c987bdfb99bcdc560c3a8dd941ee37"
 
 [[package]]
 name = "const-oid"
